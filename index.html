@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MEMORA - AR Memory Assistant</title>
+
+<!-- Face API -->
+<script defer src="https://unpkg.com/face-api.js@0.22.2/dist/face-api.min.js"></script>
+
+<!-- Your Script -->
+<script defer src="script.js"></script>
+
+<style>
+body{
+  margin:0;
+  background:black;
+  overflow:hidden;
+  font-family:Arial;
+}
+
+#video{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transform: scaleX(-1);
+}
+
+#label{
+  position:absolute;
+  bottom:40px;
+  width:100%;
+  text-align:center;
+  font-size:40px;
+  color:#00ff88;
+  text-shadow:0 0 20px #00ff88;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<video id="video" autoplay muted playsinline></video>
+<div id="label">Starting Memora...</div>
+
+</body>
+</html>
